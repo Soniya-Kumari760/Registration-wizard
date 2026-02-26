@@ -1,0 +1,56 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.8.0
+2 info using node@v25.6.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\soniy\.npmrc
+5 silly config load:file:C:\Users\soniy\AppData\Roaming\npm\etc\npmrc
+6 verbose title npm create vite@latest
+7 verbose argv "create" "vite@latest"
+8 verbose logfile logs-max:10 dir:C:\Users\soniy\OneDrive\Desktop\The Registration Wizard\clean\_logs\2026-02-25T17_35_33_564Z-
+9 verbose logfile C:\Users\soniy\OneDrive\Desktop\The Registration Wizard\clean\_logs\2026-02-25T17_35_33_564Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:2247622656 maxSize:561905664 maxEntrySize:280952832
+12 http fetch GET 200 https://registry.npmjs.org/create-vite 992ms (cache miss)
+13 silly packumentCache heap:2247622656 maxSize:561905664 maxEntrySize:280952832
+14 http fetch GET 200 https://registry.npmjs.org/npm 1195ms
+15 silly idealTree buildDeps
+16 silly fetch manifest create-vite@8.3.0
+17 silly packumentCache full:https://registry.npmjs.org/create-vite cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/create-vite 225ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/create-vite set size:undefined disposed:false
+20 silly placeDep ROOT create-vite@8.3.0 OK for:  want: 8.3.0
+21 silly reify moves {}
+22 silly audit bulk request { 'create-vite': [ '8.3.0' ] }
+23 http cache create-vite@https://registry.npmjs.org/create-vite/-/create-vite-8.3.0.tgz 0ms (cache hit)
+24 silly tarball no local data for create-vite@https://registry.npmjs.org/create-vite/-/create-vite-8.3.0.tgz. Extracting by manifest.
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 351ms
+26 silly audit report {}
+27 http fetch GET 200 https://registry.npmjs.org/create-vite/-/create-vite-8.3.0.tgz 1346ms (cache miss)
+28 verbose stack Error: command failed
+28 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:22:22)
+28 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+28 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+28 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+28 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+28 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\libnpmexec\lib\run-script.js:60:10)
+28 verbose stack     at async exec (C:\Program Files\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:307:10)
+28 verbose stack     at async Init.execCreate (C:\Program Files\nodejs\node_modules\npm\lib\commands\init.js:143:5)
+28 verbose stack     at async Init.exec (C:\Program Files\nodejs\node_modules\npm\lib\commands\init.js:46:14)
+28 verbose stack     at async Npm.exec (C:\Program Files\nodejs\node_modules\npm\lib\npm.js:208:9)
+29 verbose pkgid soniy@1.0.0
+30 error code 3221225786
+31 error path C:\Users\soniy\OneDrive\Desktop\The Registration Wizard
+32 error command failed
+33 error command C:\WINDOWS\system32\cmd.exe /d /s /c create-vite
+34 verbose cwd C:\Users\soniy\OneDrive\Desktop\The Registration Wizard
+35 verbose os Windows_NT 10.0.26200
+36 verbose node v25.6.0
+37 verbose npm  v11.8.0
+38 notice
+38 notice New [33mminor[39m version of npm available! [33m11.8.0[39m -> [34m11.10.1[39m
+38 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.10.1[39m
+38 notice To update run: [4mnpm install -g npm@11.10.1[24m
+38 notice  { force: true, Symbol(proc-log.meta): true }
+39 verbose exit -1073741510
+40 verbose code -1073741510
+41 error A complete log of this run can be found in: C:\Users\soniy\OneDrive\Desktop\The Registration Wizard\clean\_logs\2026-02-25T17_35_33_564Z-debug-0.log
